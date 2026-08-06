@@ -1,0 +1,22 @@
+model Model
+	culture: ru-RU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: uk-UA
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Orders"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Orders
+ref table DateTableTemplate_11174d50-8669-40c6-8559-0bc6cc637cf3
+ref table LocalDateTable_ed67b773-c1e5-4d93-a111-7376c2ddbc5b
+ref table LocalDateTable_4a3efc7c-9d79-4e6a-8726-4a130b5dfd65
+
+ref cultureInfo ru-RU
+

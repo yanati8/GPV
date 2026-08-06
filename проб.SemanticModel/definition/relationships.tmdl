@@ -1,0 +1,10 @@
+relationship 57d85749-04e3-4f86-bb6f-d50763e3804e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Order Date'
+	toColumn: LocalDateTable_ed67b773-c1e5-4d93-a111-7376c2ddbc5b.Date
+
+relationship 64728d74-a4f7-4775-aedb-6aa623f5c3ee
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Ship Date'
+	toColumn: LocalDateTable_4a3efc7c-9d79-4e6a-8726-4a130b5dfd65.Date
+

@@ -1,0 +1,238 @@
+table Orders
+	lineageTag: 98afe22b-66a8-498f-b84d-61e8150105b1
+
+	column 'Row ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 37b2b817-e5fb-4810-96ab-39dfb84fa5d7
+		summarizeBy: count
+		sourceColumn: Row ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 6a2927e5-17c0-4aea-94d4-e5ebd9f7f98c
+		summarizeBy: none
+		sourceColumn: Order ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bba82f5f-f054-4188-ba5f-488a9afe4c95
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		variation Изменение
+			isDefault
+			relationship: 57d85749-04e3-4f86-bb6f-d50763e3804e
+			defaultHierarchy: LocalDateTable_ed67b773-c1e5-4d93-a111-7376c2ddbc5b.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 432570bc-8193-4ab2-8b5b-1c13f05a714f
+		summarizeBy: none
+		sourceColumn: Ship Date
+
+		variation Изменение
+			isDefault
+			relationship: 64728d74-a4f7-4775-aedb-6aa623f5c3ee
+			defaultHierarchy: LocalDateTable_4a3efc7c-9d79-4e6a-8726-4a130b5dfd65.'Иерархия дат'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Mode'
+		dataType: string
+		lineageTag: 9279757a-1ac8-4c0a-80e3-2a1ca29b2cb3
+		summarizeBy: none
+		sourceColumn: Ship Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: c856d57e-8013-483a-bdcb-bcfbfb9fef47
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: 99c9a2ad-4eea-4200-ba1a-c03420d5d831
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: b4dd842b-f02a-4ba4-9251-be8e0e8bed4f
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country/Region
+		dataType: string
+		lineageTag: 25c16ac0-b54b-4e7e-b54f-1858235e4043
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Country/Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 2d88d768-d37f-41bb-9b30-228201f688e6
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column State/Province
+		dataType: string
+		lineageTag: 1bd80a9d-6854-4ccd-925f-93fe5515be48
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: State/Province
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Postal Code'
+		dataType: string
+		lineageTag: 6e5d4f74-17fe-4b37-a053-937e2f30cb8f
+		summarizeBy: none
+		sourceColumn: Postal Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 89600299-b378-4e44-9f8b-1250e858aa51
+		dataCategory: Place
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 2f5a25f0-a4a4-4485-b92e-ce3a67a93dc1
+		summarizeBy: none
+		sourceColumn: Product ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: ec5dd73e-5c3d-492d-82cc-93a28746a7fb
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sub-Category
+		dataType: string
+		lineageTag: bf0dd211-46b5-4189-8e76-6ca74be99f41
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: 372dd002-6dbe-4926-b6d7-f91cfe320cdf
+		summarizeBy: none
+		sourceColumn: Product Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		lineageTag: aa226c1f-7db6-4531-8c36-ab7f062418ae
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: e0c0ffaf-49a4-4948-8190-a0262e9b3e9e
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discount
+		dataType: double
+		lineageTag: bfda71c3-ce75-4e92-ad5f-c592f2f16f3e
+		summarizeBy: sum
+		sourceColumn: Discount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Profit
+		dataType: double
+		lineageTag: bf21a970-9252-4fa6-b140-bb0863ee6e84
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Profit Margin'
+		dataType: double
+		lineageTag: 8f3043f5-8682-48d9-a7fd-09e6d4359e4a
+		summarizeBy: sum
+		sourceColumn: Profit Margin
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Delivery Days'
+		dataType: int64
+		lineageTag: 5ccc804f-9323-4424-8a28-7c6019416de7
+		summarizeBy: sum
+		sourceColumn: Delivery Days
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Источник = Excel.Workbook(File.Contents("C:\Users\ytytarenko\Downloads\Sample - Superstore.xlsx"), null, true),
+				    Orders_Sheet = Источник{[Item="Orders",Kind="Sheet"]}[Data],
+				    #"Повышенные заголовки" = Table.PromoteHeaders(Orders_Sheet, [PromoteAllScalars=true]),
+				    #"Измененный тип" = Table.TransformColumnTypes(#"Повышенные заголовки",{{"Row ID", Int64.Type}, {"Order ID", type text}, {"Order Date", type date}, {"Ship Date", type date}, {"Ship Mode", type text}, {"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}, {"Country/Region", type text}, {"City", type text}, {"State/Province", type text}, {"Postal Code", type text}, {"Region", type text}, {"Product ID", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Sales", type number}, {"Quantity", Int64.Type}, {"Discount", type number}, {"Profit", type number}}),
+				    #"Добавлен пользовательский объект" = Table.AddColumn(#"Измененный тип", "Profit Margin", each [Profit]/[Sales]),
+				    #"Измененный тип1" = Table.TransformColumnTypes(#"Добавлен пользовательский объект",{{"Profit Margin", Percentage.Type}}),
+				    #"Добавлен пользовательский объект1" = Table.AddColumn(#"Измененный тип1", "Delivery Days", each Duration.Days([Ship Date]-[Order Date])),
+				    #"Измененный тип2" = Table.TransformColumnTypes(#"Добавлен пользовательский объект1",{{"Delivery Days", Int64.Type}})
+				in
+				    #"Измененный тип2"
+
+	annotation PBI_NavigationStepName = Навигация
+
+	annotation PBI_ResultType = Table
+
