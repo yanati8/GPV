@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "f995db08ccccd79836e6",
-  "displayName": "Страница 1",
+  "displayName": "Звіт",
   "displayOption": "FitToPage",
   "height": 720,
   "width": 1280
